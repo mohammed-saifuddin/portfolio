@@ -1,5 +1,57 @@
 import { useEffect, useRef, useState } from 'react';
-import { profile, stats, skills, experience, projects, courses, education } from './data.js';
+import { profile, stats, skills, experience, projects, courses, education, defaultTheme } from './data.js';
+
+const THEMES = [
+  { id: 'aurora', name: 'Aurora', colors: ['#7c5cff', '#00d4ff', '#ff4d9d'] },
+  { id: 'terminal', name: 'Terminal', colors: ['#00e676', '#00e5ff', '#c6ff00'] },
+  { id: 'cloud', name: 'AWS Cloud', colors: ['#3b82f6', '#38bdf8', '#ff9900'] },
+  { id: 'sunset', name: 'Sunset', colors: ['#ff5e3a', '#ffc145', '#ff2e88'] },
+  { id: 'light', name: 'Light', colors: ['#f5f6fb', '#6246ea', '#e11d74'] },
+];
+
+function ThemeSwitcher() {
+  const [theme, setTheme] = useState(
+    () => localStorage.getItem('theme') || defaultTheme || 'aurora'
+  );
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
+  }, [theme]);
+
+  return (
+    <div className="theme-switcher">
+      {open && (
+        <div className="theme-panel" role="menu">
+          {THEMES.map((t) => (
+            <button
+              key={t.id}
+              className={`theme-option ${theme === t.id ? 'active' : ''}`}
+              onClick={() => {
+                setTheme(t.id);
+                setOpen(false);
+              }}
+            >
+              <span className="swatch">
+                {t.colors.map((c) => <i key={c} style={{ background: c }} />)}
+              </span>
+              {t.name}
+            </button>
+          ))}
+        </div>
+      )}
+      <button
+        className="theme-toggle"
+        onClick={() => setOpen(!open)}
+        aria-label="Change theme"
+        title="Change theme"
+      >
+        🎨
+      </button>
+    </div>
+  );
+}
 
 /* ---------- hooks ---------- */
 
@@ -404,6 +456,7 @@ export default function App() {
     <>
       <Background />
       <ScrollProgress />
+      <ThemeSwitcher />
       <Nav />
       <main>
         <Hero />
