@@ -18,7 +18,7 @@ export const profile = {
   email: 'saifuddin280400@gmail.com',
   phone: '+91-9866575786',
   github: 'https://github.com/mohammed-saifuddin',
-  linkedin: '', // add your LinkedIn URL here to show it
+  linkedin: 'https://www.linkedin.com/in/mohammed-saifuddin-34a4761a7',
   resume: '', // e.g. './Saifuddin_Resume.pdf' (put the file in /public)
   summary:
     'Associate Software Engineer with a strong grip on both development and AWS DevOps. On the development side, I build NetSuite customizations and self-service portals using SuiteScript 2.x, Suitelets and React. On the cloud side, I deploy scalable, secure applications on AWS (EC2, S3, RDS, VPC, IAM) and automate everything around them with Jenkins, GitHub Actions, Docker, Kubernetes, Terraform and Ansible, from CI/CD pipelines to infrastructure as code and monitoring.',
