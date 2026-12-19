@@ -1,8 +1,8 @@
 // ✏️ Edit this file to update your portfolio content.
 
-// Theme visitors see first: 'aurora' | 'terminal' | 'cloud' | 'sunset' | 'light'
+// Theme visitors see first: 'violet' | 'aurora' | 'terminal' | 'cloud' | 'sunset' | 'light'
 // (visitors can switch with the 🎨 button; their choice is remembered)
-export const defaultTheme = 'aurora';
+export const defaultTheme = 'violet';
 
 export const profile = {
   name: 'Mohammed Saifuddin',

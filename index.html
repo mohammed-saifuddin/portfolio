@@ -13,7 +13,7 @@
   <body>
     <script>
       // apply saved theme before React loads (avoids a color flash)
-      try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+      try { var t = localStorage.getItem('theme') || 'violet'; document.documentElement.setAttribute('data-theme', t); } catch (e) { document.documentElement.setAttribute('data-theme', 'violet'); }
     </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>

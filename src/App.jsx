@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { profile, stats, skills, experience, projects, courses, education, defaultTheme } from './data.js';
 
 const THEMES = [
+  { id: 'violet', name: 'Violet', colors: ['#8b5cf6', '#c084fc', '#e879f9'] },
   { id: 'aurora', name: 'Aurora', colors: ['#7c5cff', '#00d4ff', '#ff4d9d'] },
   { id: 'terminal', name: 'Terminal', colors: ['#00e676', '#00e5ff', '#c6ff00'] },
   { id: 'cloud', name: 'AWS Cloud', colors: ['#3b82f6', '#38bdf8', '#ff9900'] },
@@ -11,7 +12,7 @@ const THEMES = [
 
 function ThemeSwitcher() {
   const [theme, setTheme] = useState(
-    () => localStorage.getItem('theme') || defaultTheme || 'aurora'
+    () => localStorage.getItem('theme') || defaultTheme || 'violet'
   );
   const [open, setOpen] = useState(false);
 

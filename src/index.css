@@ -20,6 +20,26 @@
   --radius: 18px;
 }
 
+/* Violet: all-violet palette (default) */
+[data-theme='violet'] {
+  --bg: #0a0614;
+  --text: #ede7fb;
+  --muted: #a99cc9;
+  --primary: #8b5cf6;
+  --cyan: #c084fc;
+  --pink: #e879f9;
+  --glass: rgba(167, 139, 250, 0.05);
+  --border: rgba(167, 139, 250, 0.14);
+  --grid: rgba(167, 139, 250, 0.05);
+  --surface: rgba(20, 12, 38, 0.8);
+  --nav-bg: rgba(10, 6, 20, 0.8);
+  --menu-bg: rgba(16, 9, 32, 0.97);
+  --code: #c9bce8;
+  --code-str: #f0abfc;
+  --chip-text: #d8c8ff;
+  --blob: 0.42;
+}
+
 /* Terminal / Matrix green: DevOps vibe */
 [data-theme='terminal'] {
   --bg: #020805;
