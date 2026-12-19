@@ -13,7 +13,7 @@ export const profile = {
   location: 'Hyderabad, Telangana, India',
   email: 'saifuddin280400@gmail.com',
   phone: '+91-9866575786',
-  github: 'https://github.com/mohammedsaifuddin',
+  github: 'https://github.com/mohammed-saifuddin',
   linkedin: '', // add your LinkedIn URL here to show it
   resume: '', // e.g. './Saifuddin_Resume.pdf' (put the file in /public)
   summary:
